@@ -4,3 +4,20 @@ dist
 server/public
 vite.config.ts.*
 *.tar.gz
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment
+.env
+.env.*
+
+# Replit
+.replit
+replit.nix
+.cache/
+.config/
+
+# Logs
+*.log
+npm-debug.log*
